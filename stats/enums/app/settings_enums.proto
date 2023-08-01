@@ -3466,6 +3466,9 @@ enum PageId {
     // OS: T
     SUW_DREAM = 1935;
 
+    // OPEN: Settings > battery > charging mode
+    BATTERY_CHARGING_STATE = 2023;
+
 }
 
 // Battery Saver schedule types.
