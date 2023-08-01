@@ -4023,6 +4023,10 @@ enum PageId {
     // CATEGORY: SETTINGS
     // OS: U
     VPN_APP_MANAGEMENT = 2033;
+
+    // OPEN: Settings > battery > charging mode
+    BATTERY_CHARGING_STATE = 2023;
+
 }
 
 // Battery Saver schedule types.
