@@ -5013,6 +5013,9 @@ enum PageId {
     // CATEGORY: SETTINGS
     // OS: V
     DIALOG_AUDIO_STREAM_MAIN_JOIN_FAILED_TIMEOUT = 2098;
+
+    // OPEN: Settings > battery > charging mode
+    BATTERY_CHARGING_STATE = 3000;
 }
 
 // Battery Saver schedule types.
