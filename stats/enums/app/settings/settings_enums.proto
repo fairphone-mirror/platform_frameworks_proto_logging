@@ -5657,6 +5657,9 @@ enum PageId {
     // OPEN: Settings > Connected devices
     // CATEGORY: SETTINGS
     SETTINGS_CONNECTED_DEVICES_ENTRYPOINT = 2159;
+
+    // OPEN: Settings > battery > charging mode
+    BATTERY_CHARGING_STATE = 3000;
 }
 
 // Battery Saver schedule types.
